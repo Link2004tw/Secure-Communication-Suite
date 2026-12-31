@@ -9,6 +9,8 @@
 > local chat history, and test suites — the report in `report/` documents the
 > full team split.
 
+**Live interactive demo:** [link2004tw.github.io/projects/secure-communication-suite/](https://link2004tw.github.io/projects/secure-communication-suite/) — interactive tour of the key-store lifecycle, PBKDF2 → HKDF derivation and the handshake.
+
 A Python suite that secures communication with AES, RSA, SHA-256, password-based authentication and sessions, and demonstrates it with an encrypted TCP service and a desktop chat GUI.
 
 ## Features
