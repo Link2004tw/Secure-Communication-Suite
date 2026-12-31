@@ -1,5 +1,14 @@
 # Secure Communication Suite
 
+> **Fork note** — this is a portfolio mirror of a five-person CSE461 course
+> project (Ain Shams University). The canonical repository, with the full
+> team history and attribution, is
+> [nadaserour/Secure-Communication-Suite](https://github.com/nadaserour/Secure-Communication-Suite).
+> My contributions (per the public commit history): the encrypted key store,
+> the threaded crypto pipeline, the end-to-end encrypted messaging layer,
+> local chat history, and test suites — the report in `report/` documents the
+> full team split.
+
 A Python suite that secures communication with AES, RSA, SHA-256, password-based authentication and sessions, and demonstrates it with an encrypted TCP service and a desktop chat GUI.
 
 ## Features
